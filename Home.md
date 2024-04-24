@@ -11,7 +11,8 @@
 
 
 
-![image](https://github.com/Danyastef/52/assets/145836513/50d9b963-cb23-4bb3-be2f-c5b2c0400de1)
+![image](https://github.com/Danyastef/52/assets/145836513/0dbff251-59ba-4842-88a0-65a6e9f8d8c4)
+
 
 
 
